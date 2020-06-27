@@ -1,13 +1,18 @@
 ## Problem statement:
-We want to deblur images degraded by a _linear_ motion blur such as this one:
-![blurred lena](https://github.com/TheToadAlly/MotionBlur/blob/master/utils/imgs/blurred_lena.jpg)
+We use a convolutional neural network to estimate the blur kernel of an input image.  
+Unlike conventional methods, this allows us to perform blind deblurring (see diagram below)
 
-Knowing the kernel blur, we can deconvole the algorithm using a classical algorithm such as the Wiener filter (see below). Note the ringing effects, typical of the Wiener filter. In the future, we can replace the Wiener filter by a TV deconvolution, which yields better results.
+<center>
 
-![deconv lena](https://github.com/TheToadAlly/MotionBlur/blob/master/utils/imgs/deconv_lena.jpg)
+| ![space-1.jpg](https://github.com/luczeng/MotionBlur/blob/develop/imgs/method_diagram.png) | 
+|:--:| 
+| *Top: traditional deblurring methods. Bottom: our approach* |
 
-## Results:
+</center>
 
-Here are the results on some randomly samples angles of the rotation kernel:
+## Learning task
+The task is formulated as a supervised learning task. For now, we are exploring both classification and regression to infer the blur kernel.  
+One interesting feature of our problem formulation is that it allows for cheap access to data.
 
-![results](https://github.com/TheToadAlly/MotionBlur/blob/master/utils/imgs/results.jpg)
+## Forward problem
+... Coming...
